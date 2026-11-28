@@ -1,0 +1,15 @@
+{
+  "unknown": "Bilinmeyen bir hata oluştu.",
+  "network": "İnternet bağlantınızı kontrol edip tekrar deneyin.",
+  "permissionDenied": "Bu işlem için yetkiniz bulunmuyor.",
+  "sessionExpired": "Oturumunuz sona erdi. Lütfen tekrar giriş yapın.",
+  "validation": "Lütfen girdiğiniz bilgileri kontrol edin.",
+  "auth": {
+    "invalidCredential": "E-posta adresi veya şifre hatalı.",
+    "userNotFound": "Bu e-posta adresiyle kayıtlı kullanıcı bulunamadı.",
+    "emailInUse": "Bu e-posta adresi zaten kullanılıyor.",
+    "weakPassword": "Şifreniz en az 8 karakter olmalıdır.",
+    "tooManyRequests": "Çok fazla deneme yaptınız. Lütfen biraz bekleyin.",
+    "requiresRecentLogin": "Güvenlik için yeniden giriş yapmanız gerekiyor."
+  }
+}

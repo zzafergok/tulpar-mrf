@@ -1,0 +1,18 @@
+{
+  "title": "Ayarlar",
+  "theme": "Tema",
+  "themeSystem": "Sistem",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "language": "Dil",
+  "notifications": "Push Bildirimleri",
+  "analyticsConsent": "Analitik İzni",
+  "privacyPolicy": "Gizlilik Politikası",
+  "termsOfService": "Kullanım Koşulları",
+  "kvkk": "KVKK Aydınlatma Metni",
+  "editProfile": "Profili Düzenle",
+  "deleteAccount": "Hesabı Kalıcı Olarak Sil",
+  "deleteConfirmTitle": "Hesabınızı silmek istediğinize emin misiniz?",
+  "deleteConfirmBody": "Bu işlem tüm profil ve abonelik verilerinizi kalıcı olarak temizler ve geri alınamaz.",
+  "confirmDelete": "Evet, Hesabı Sil"
+}

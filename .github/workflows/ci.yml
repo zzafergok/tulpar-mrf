@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  quality-and-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: npx firebase-tools@latest emulators:exec --config firebase/firebase.json --only auth,firestore,storage "pnpm --filter @tulpar-mrf/rules-tests test"
+      - run: npx firebase-tools@latest emulators:exec --config firebase/firebase.json --only auth,firestore,functions "pnpm --filter @tulpar-mrf/functions test"

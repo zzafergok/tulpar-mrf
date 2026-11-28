@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "dev": "tulpar-mrf-dev",
+    "staging": "tulpar-mrf-staging",
+    "prod": "tulpar-mrf-prod"
+  }
+}

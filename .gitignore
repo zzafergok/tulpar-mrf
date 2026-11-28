@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+lib/
+build/
+coverage/
+.turbo/
+
+# Expo
+.expo/
+apps/mobile/ios/
+apps/mobile/android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+apps/mobile/firebase/**/GoogleService-Info.plist
+apps/mobile/firebase/**/google-services.json
+firebase/functions/.secret.local
+
+# Logs & OS
+*.log
+.DS_Store
+firebase-debug.log
+firestore-debug.log
+ui-debug.log

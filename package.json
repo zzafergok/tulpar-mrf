@@ -1,0 +1,64 @@
+{
+  "name": "tulpar-mrf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TULPAR-MRF: Expo (React Native), Expo Router, @react-native-firebase, Cloud Functions v2, Security Rules, TanStack Query, Zustand, Unistyles ve MMKV ile production uyumlu monorepo şablonu.",
+  "license": "MIT",
+  "author": "Tulpar Team",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @tulpar-mrf/mobile start",
+    "ios": "pnpm --filter @tulpar-mrf/mobile ios",
+    "android": "pnpm --filter @tulpar-mrf/mobile android",
+    "emulators": "firebase emulators:start --config firebase/firebase.json",
+    "seed": "tsx firebase/seed/seed.ts",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm --filter @tulpar-mrf/shared build && pnpm --filter @tulpar-mrf/mobile typecheck && pnpm --filter @tulpar-mrf/functions typecheck && pnpm --filter @tulpar-mrf/rules-tests typecheck",
+    "test": "pnpm --filter @tulpar-mrf/shared build && pnpm --filter @tulpar-mrf/shared test && pnpm --filter @tulpar-mrf/mobile test",
+    "test:rules": "firebase emulators:exec --config firebase/firebase.json --only auth,firestore,storage \"pnpm --filter @tulpar-mrf/rules-tests test\"",
+    "test:functions": "firebase emulators:exec --config firebase/firebase.json --only auth,firestore,functions \"pnpm --filter @tulpar-mrf/functions test\"",
+    "e2e": "maestro test .maestro",
+    "build:dev": "pnpm --filter @tulpar-mrf/mobile exec eas build --profile development --platform all",
+    "build:staging": "pnpm --filter @tulpar-mrf/mobile exec eas build --profile staging --platform all",
+    "build:prod": "pnpm --filter @tulpar-mrf/mobile exec eas build --profile production --platform all",
+    "update:staging": "pnpm --filter @tulpar-mrf/mobile exec eas update --branch staging",
+    "update:prod": "pnpm --filter @tulpar-mrf/mobile exec eas update --branch production",
+    "deploy:functions": "pnpm --filter @tulpar-mrf/functions build && firebase deploy --config firebase/firebase.json --only functions",
+    "deploy:rules": "firebase deploy --config firebase/firebase.json --only firestore,storage",
+    "feature:create": "tsx scripts/create-feature.ts",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "eslint --fix --max-warnings 0",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^22.15.0",
+    "eslint": "^9.39.0",
+    "eslint-config-expo": "~58.0.4",
+    "eslint-plugin-import": "^2.32.0",
+    "globals": "^17.14.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.8.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.56.0",
+    "vitest": "^4.1.0"
+  }
+}

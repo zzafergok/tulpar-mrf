@@ -1,0 +1,48 @@
+{
+  "appName": "TULPAR-MRF",
+  "loading": "Loading...",
+  "retry": "Try Again",
+  "save": "Save",
+  "cancel": "Cancel",
+  "offlineBanner": "You are offline. Showing cached data.",
+  "emptyTitle": "Nothing Here Yet",
+  "emptyDescription": "There is no content to display right now.",
+  "errorTitle": "Something Went Wrong",
+  "errorDescription": "An unexpected error occurred. Please try again.",
+  "tabs": {
+    "home": "Home",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "home": {
+    "welcome": "TULPAR-MRF Ready",
+    "subtitle": "Expo Router, RNFirebase, TanStack Query and Cloud Functions v2 are wired.",
+    "openPaywall": "Explore Pro Plan",
+    "proBadge": "PRO ACTIVE",
+    "freeBadge": "FREE PLAN"
+  },
+  "onboarding": {
+    "title": "Production-Grade Mobile Foundation",
+    "subtitle": "Strict Firestore Security Rules, realtime sync, multi-variant config and OTA updates.",
+    "cta": "Get Started"
+  },
+  "forceUpdate": {
+    "title": "Update Required",
+    "description": "Please update to the latest version to continue using the app.",
+    "button": "Open Store"
+  },
+  "notFound": {
+    "title": "Screen Not Found",
+    "backHome": "Back to Home"
+  },
+  "paywall": {
+    "title": "TULPAR Pro",
+    "subtitle": "RevenueCat subscriptions synced via verified Cloud Function webhooks.",
+    "monthly": "Monthly Pro",
+    "yearly": "Yearly Pro",
+    "purchase": "Start Subscription",
+    "restore": "Restore Purchases",
+    "active": "Your Pro entitlement is active.",
+    "termsHint": "Subscriptions auto-renew unless cancelled at least 24 hours before renewal."
+  }
+}

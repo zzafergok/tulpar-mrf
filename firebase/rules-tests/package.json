@@ -1,0 +1,19 @@
+{
+  "name": "@tulpar-mrf/rules-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run test"
+  },
+  "dependencies": {
+    "@tulpar-mrf/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^11.9.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

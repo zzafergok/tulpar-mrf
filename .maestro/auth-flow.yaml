@@ -1,0 +1,10 @@
+appId: com.tulpar.mrf.dev
+---
+- launchApp
+- assertVisible: 'Giriş Yap'
+- tapOn: 'E-posta'
+- inputText: 'demo@tulpar.dev'
+- tapOn: 'Şifre'
+- inputText: 'Password123!'
+- tapOn: 'E-posta ile Giriş Yap'
+- assertVisible: 'TULPAR-MRF Hazır'

@@ -1,0 +1,48 @@
+{
+  "appName": "TULPAR-MRF",
+  "loading": "Yükleniyor...",
+  "retry": "Tekrar Dene",
+  "save": "Kaydet",
+  "cancel": "İptal",
+  "offlineBanner": "İnternet bağlantısı yok. Çevrimdışı önbellek gösteriliyor.",
+  "emptyTitle": "Kayıt Bulunamadı",
+  "emptyDescription": "Burada henüz gösterilecek içerik yok.",
+  "errorTitle": "Bir Hata Oluştu",
+  "errorDescription": "Beklenmeyen bir sorun oluştu. Lütfen tekrar deneyin.",
+  "tabs": {
+    "home": "Ana Sayfa",
+    "profile": "Profil",
+    "settings": "Ayarlar"
+  },
+  "home": {
+    "welcome": "TULPAR-MRF Hazır",
+    "subtitle": "Expo Router, RNFirebase, TanStack Query ve Cloud Functions v2 entegrasyonu aktif.",
+    "openPaywall": "Pro Planı İncele",
+    "proBadge": "PRO ÜYELİK AKTİF",
+    "freeBadge": "ÜCRETSİZ PLAN"
+  },
+  "onboarding": {
+    "title": "Üretim Standardında Mobil Altyapı",
+    "subtitle": "Güvenli Firestore kuralları, anlık senkronizasyon, çoklu ortam ve OTA güncellemelerle hızlı başlangıç.",
+    "cta": "Başla"
+  },
+  "forceUpdate": {
+    "title": "Güncelleme Gerekli",
+    "description": "Uygulamayı kullanmaya devam edebilmek için lütfen en güncel sürüme yükseltin.",
+    "button": "Mağazaya Git"
+  },
+  "notFound": {
+    "title": "Sayfa Bulunamadı",
+    "backHome": "Ana Sayfaya Dön"
+  },
+  "paywall": {
+    "title": "TULPAR Pro",
+    "subtitle": "RevenueCat abonelik yönetimi ve sunucu doğrulamalı entitlement desteği.",
+    "monthly": "Aylık Pro",
+    "yearly": "Yıllık Pro",
+    "purchase": "Aboneliği Başlat",
+    "restore": "Satın Almaları Geri Yükle",
+    "active": "Pro erişiminiz aktif.",
+    "termsHint": "Abonelikler dönem bitiminden 24 saat önce iptal edilmedikçe otomatik yenilenir."
+  }
+}

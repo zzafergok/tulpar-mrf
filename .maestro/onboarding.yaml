@@ -1,0 +1,7 @@
+appId: com.tulpar.mrf.dev
+---
+- launchApp:
+    clearState: true
+- assertVisible: 'Üretim Standardında Mobil Altyapı'
+- tapOn: 'Başla'
+- assertVisible: 'Giriş Yap'

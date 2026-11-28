@@ -1,0 +1,27 @@
+name: Firebase Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        type: choice
+        options: [dev, staging, prod]
+        default: staging
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @tulpar-mrf/functions build
+      - run: npx firebase-tools@latest deploy --config firebase/firebase.json --project ${{ inputs.project }} --only functions,firestore,storage
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
