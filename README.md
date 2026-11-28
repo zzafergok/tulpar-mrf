@@ -81,7 +81,7 @@ tulpar-mrf/
 ### Adım 1: Bağımlılıkları Yükleyin
 
 ```bash
-cd /Users/zafergok/Documents/github/ZAFER/TEMPLATE/tulpar-mrf
+cd tulpar-mrf
 pnpm install
 cp .env.example .env
 ```
@@ -111,7 +111,7 @@ pnpm seed
 APP_VARIANT=development pnpm --filter @tulpar-mrf/mobile exec npx expo prebuild --clean
 pnpm ios    # veya pnpm android
 
-# 4. Sonraki günlerde hızlı JS geliştirme
+# 4. Sonraki günlerde hızlı JS geliştirme (emulator açıkken ayrı terminalde çalıştırın)
 pnpm dev    # expo start --dev-client
 ```
 
@@ -131,11 +131,19 @@ Bu komut `apps/mobile/src/features/orders/` (`api/`, `hooks/`, `screens/`, `comp
 
 ```bash
 pnpm lint             # ESLint flat config + mimari import sınırları (0 warning)
+pnpm lint:fix         # ESLint otomatik düzeltme
+pnpm format           # Prettier tüm repo formatlama
+pnpm format:check     # Prettier biçim kontrolü
 pnpm typecheck        # shared build + mobile + functions + rules-tests
 pnpm test             # packages/shared/test + apps/mobile/test
 pnpm test:rules       # firebase/rules-tests/test (JDK 21+ gerekir)
 pnpm test:functions   # firebase/functions/test (JDK 21+ gerekir)
 pnpm e2e              # .maestro/ E2E akışları
+pnpm ios / android    # Expo dev build yerel çalıştırma
+pnpm build:dev        # EAS development build (build:staging / build:prod mevcuttur)
+pnpm update:staging   # Staging OTA update (update:prod mevcuttur)
+pnpm deploy:rules     # Firestore & Storage kurallarını Firebase'e dağıtır
+pnpm deploy:functions # Cloud Functions dağıtır
 ```
 
 ---

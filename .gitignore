@@ -4,16 +4,17 @@ node_modules/
 
 # Build outputs
 dist/
-lib/
 build/
 coverage/
-.turbo/
+*.tsbuildinfo
+firebase/functions/lib/
 
 # Expo
 .expo/
 apps/mobile/ios/
 apps/mobile/android/
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
@@ -22,15 +23,19 @@ apps/mobile/android/
 
 # Environment & local secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+firebase/functions/.env*
+!firebase/functions/.env.example
 apps/mobile/firebase/**/GoogleService-Info.plist
 apps/mobile/firebase/**/google-services.json
 firebase/functions/.secret.local
 
-# Logs & OS
+# Logs, Firebase & OS
 *.log
+.firebase/
 .DS_Store
-firebase-debug.log
-firestore-debug.log
-ui-debug.log
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+storage-debug.log*
